@@ -1,11 +1,16 @@
 Syllabus del corso TPSI del 5° anno per gli istituti tecnici
 
-# Stack MEAN
-1. Mongo DB
-2. Rest Api
+# 1. Stack MEAN
+1.1. Mongo DB
+1.2. Rest Api
    * Con Node
    * Con Python
-3. Ripasso di Angular
-4. Oauth 2.0
-5. Docker
-6. Hosting e cloud computing
+1.3. Ripasso di Angular
+
+# 2.Tecnologie per lo sviluppo web moderno
+2.1. Websocket
+2.2. Oauth 2.0
+
+# 3. DevOps e cloud computing
+3.1. Docker
+3.2. Hosting e cloud computing

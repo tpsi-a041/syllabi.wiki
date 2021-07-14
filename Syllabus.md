@@ -1,0 +1,24 @@
+Syllabus del corso TPSI del 5° anno per gli istituti tecnici
+
+### 1. Stack MEAN  
+> * [TEO] [Introducing to full stack development](https://docs.google.com/document/d/1Ws0qdbgYS6xPtIMYFD5HmHYwyxUd1uLa00UzhN1VtUY)  
+#### 1.1. Node js e Express  
+> * [LAB] [Create a first Express app](https://github.com/malizia-g/ESEMPI_EXPRESS/wiki)
+> * [TEO] [Capiere le callback asincrone](https://docs.google.com/document/d/19ziT_z8aPii14MG7KwpXxshgKSe2gio81SRCtBDWVG8)
+#### 1.2. Mongo DB  
+#### 1.3. Rest Api e Http Api 
+     1.3.1 Http Api Con Node  
+     1.3.2 Http Api Con Python  
+#### 1.4. Ripasso di Angular  
+
+***
+
+### 2. Tecnologie per lo sviluppo web moderno
+#### 2.1. Websocket
+#### 2.2. Oauth 2.0
+
+***
+
+### 3. DevOps e cloud computing
+#### # 3.1. Docker
+#### 3.2. Hosting e cloud computing

@@ -7,6 +7,9 @@ Syllabus del corso TPSI del 5° anno per gli istituti tecnici
 > * [TEO] [Capiere le callback asincrone](https://docs.google.com/document/d/19ziT_z8aPii14MG7KwpXxshgKSe2gio81SRCtBDWVG8)
 > * [LAB] [A full website](https://docs.google.com/document/d/1aUPWKGRRKPkfNlPOyFgGPHqTk4l_YTgeRpCFu-SbEwk)
 > * [LAB] [Template for a MEAN App](https://docs.google.com/document/d/1ZTK61PassuOFoGs0mzzTQcZFq6Mo7cTgWX9qCmDhpII/)
+> * [VER] [Verifica fila A](https://docs.google.com/forms/d/1Rc-pDskQs74NC66kr-icG3_7CfeZD5PYiHYIFzAoAyQ/edit)
+> * [VER] [Verifica fila B](https://docs.google.com/forms/d/1LphkjvAF5ERlNww3xDR_VJRzcFFcZuo9F3tyTE7gvnk/edit)
+> * [VER] [Verifiche pratiche](https://drive.google.com/drive/u/0/folders/1VnYCvOsHUCzZy8P-76IdEOQzfm9tIQrs)
 #### 1.2. Mongo DB  
 #### 1.3. Rest Api e Http Api 
      1.3.1 Http Api Con Node  

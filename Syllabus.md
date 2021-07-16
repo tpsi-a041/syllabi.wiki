@@ -82,10 +82,21 @@ Syllabus del corso TPSI del 5° anno per gli istituti tecnici
 ***
 
 ### 3. DevOps e cloud computing (Questa parte può essere fatta con GPOI)
-#### 3.1. Microservizi
+#### 3.1. Microservizi e CLOUD
 > * [TEO] [Introduzione](https://docs.google.com/document/d/1TPjh1e9d-5pNc0GkhchldJIqUW1KsMiY0U8yfHWFt5k)
+> * [TEO] [Approfondimento](https://drive.google.com/file/d/1xxNvYmgcO6QZakDWaAQ3JIu5zwSnS3ve)
 
 #### 3.2. Infrastructure as a code - Docker
-> * [TEO] Docker(https://docs.google.com/document/d/1lJsYo_yNMpBHL-LzR3ASjNhpWKrPmy0uFAnIeH_vBUo)
+> * [TEO] ]Docker](https://docs.google.com/document/d/1lJsYo_yNMpBHL-LzR3ASjNhpWKrPmy0uFAnIeH_vBUo)
+> * [LAB] [Introduzione](https://docs.google.com/document/d/1e6Sfx5tFFbmIGD376l-7gwQLmUpoqabf-8C_TldNkC0/)
+> * [LAB] [Volumi su Docker](https://docs.google.com/document/d/13Mmm9EEG-wS8-QVH_gtlMoZjrt122gVCmngKi56dsUw)
+> * [LAB] [Applicazioni multi container](https://docs.google.com/document/d/1jNM7vBAkxLCNXcJexQfttES7co-xQeDH-Jb-7M-xnug/)
+> * [VER] [Verifica teorica su docker](https://docs.google.com/forms/d/1n1_PBbg7mTPW2c3bfzDw7KuyUCfsot4FaQDloM7XhrU)
 
-#### 3.3. Hosting e cloud computing
+#### 3.3. Hosting
+> * [TEO] TODO - PAAS vs BAAS vs FAAS
+> * [LAB] [Netlify - FAAS](https://docs.google.com/document/d/12cuymJzNRIHPU4bjQ3yYL8Akh6TbQm1yA77KwoE3Cbs/)
+> * [LAB] [Angular app on Netlify](https://docs.google.com/document/d/18A7yJnwx13FWLY8SkaAfUDWNBY6TZHZ23S-10JmY3C0/)
+> * [SRC] [SORGENTI PER NETLIFY - Utili come progetti di base](https://docs.google.com/document/d/1MyxOxqoXijDmG6c8aJvp87q2e8PJUaF_jlT1YHZSO2Q)
+> * [LAB] [Heroku - PAAS](https://github.com/malizia-g/heroku_gitpod/wiki)
+> * [LAB] [Firebase - BAAS] TODO

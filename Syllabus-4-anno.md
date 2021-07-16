@@ -39,13 +39,32 @@ Syllabus del corso TPSI del 4° anno per gli istituti tecnici
 > * [VER] [Fila A-B - Pratico](https://docs.google.com/document/d/1w7QnxY4bGko1A_tqgdYAElcMENiG_In7VExBwVjMk6M)
 > * [TEO] [Bootstrapping](https://docs.google.com/document/d/19o34hDZ6pQ4VY1AEEpg_PhzuAPNJCA_FpJZnkj3E8ns/)
 
-### 3.3 Angular - Reddit Like App
+#### 3.3 Angular - Reddit Like App
 > * [LAB] [Reddit like App](https://docs.google.com/document/d/16L1Yt_rEOBlhgamp_3V1GyT-y_4zv1O40CQJ76IsND8/)
 > * [LAB] [Adding bootstrap](https://docs.google.com/document/d/14TAYiID9ohVlP09gnN4VX061-hoxrZkbNGvm92hokV8/)
 > * [PRG] [Post spammer - preparazione alla verifica](https://docs.google.com/document/d/1XjU9cRGxi-Fv9OTgeHjELPmnrKTLboaApkIBJSEmtiI/)
 > * [VER] [Fila A-B-C-D - Pratico](https://docs.google.com/document/d/1sFtS5FDJNMsmGieWhhV91Q5DBUFP_Ge_Xanb2vA1qNw)  
+> * [VER] [Fila E - Pratico](https://docs.google.com/document/d/1XTmkq86dB1Mm6zUjuiaADJYX20OFyDBfOPSorWFvjqo)
+> * [VER] [Fila HD - Pratico](https://docs.google.com/document/d/1sqKHy18JNyPiHd0yq29TL5xeYG_vuvK8nzLQKYp4LYg)
+> * [LAB] [Adding article components](https://docs.google.com/document/d/1gRbegrYHCUJetzFK5Nbma61QFEt8-7fsGOm9tLlDkbM)
+> * [LAB] [Multiple articles](https://docs.google.com/document/d/1kKIdYJif6RRl0kBWy_btl6fwcpOdz2APwLPJyQfpBco/)
+> * [LAB] [@Input](https://docs.google.com/document/d/1eQij2MxcVI9KbChiTDoUSk1jdcSOBF6yxLi7nU-xPNE)
+> * [LAB] [New articles](https://docs.google.com/document/d/1m02VuM_a_aeBHiYhvXAHpHTOad2hPUyx6cQLTTuCXio)
+> * [PRG] [Preparazione alla verifica - email](https://docs.google.com/document/d/1YBA3YIdgZG_BhuvboEdJwlodCCC47F_pxigz1OFnLE4/)
+> * [VER] [Ver Fila A - Feisbùc](https://docs.google.com/document/d/1BZE_kwAA-Fa_B-I1SL1hVRA0xnEHQOogtHy7s5tIo9Y/)
 
-***
+#### 3.4 Chiamate Http in Angular
+> * [LAB] [Http module](https://docs.google.com/document/d/1ee55fBqx7qariV8LHB1KwT-rB5S0_7LD2XbDevSnUr0/)
+> * [LAB] [Improving http client](https://docs.google.com/document/d/1fT0TZIXA_RUsx13RYk4Rrd-HxfGlgxATXzFeYZduYLQ/)
+> * [TEO] [Observer pattern](https://docs.google.com/document/d/1fsOdQoy_BswW1XMwEcxqGC-GbJV_gm5tbeWSDqqdcHI/) <-TODO
+> * [VER] [Test su chiamate htttp - Fila A](https://docs.google.com/forms/d/1wi8ErxtvaDRp4xW6c-eh3SXbK4d1dopM4PRxOMMHI3Y)
+> * [VER] [Test su chiamate htttp - Fila B](https://docs.google.com/forms/d/10hsgWkyeiySGwZ6tbCNAg_QAZU50Awv1co_lbsoNIa0) <- da finire
+> * [LAB] [Analisi di un codice](https://docs.google.com/document/d/1IzS7iDDu_fn-b4sWF8RwWe-SPmgJGPsQQsngyGVM_bQ/)
+> * [PRG] [Bacheca prenotazioni](https://docs.google.com/document/d/1y3O7hgzZjbZGyoPjN0to4p0K7q3vorfQjUnNkIMJN6I/)
+> * [LAB] [Verifica Fila A - B](https://docs.google.com/document/d/1nku1Dxbr7cw9qptkb128l3jvcC-PAIdHyofdj1VChzk/)
+> * [NOTA] : [Altre verifiche tipo](https://drive.google.com/drive/u/0/folders/1I3HyR2GFruajouCWYlVNYAmTg-hFUX8p) <- da fare ordine 
+
+
 ### 4. Two way data binding and Form validation
 
 ***

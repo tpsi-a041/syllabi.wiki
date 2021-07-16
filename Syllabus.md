@@ -1,5 +1,5 @@
-Syllabus del corso TPSI del 5° anno per gli istituti tecnici
-
+Syllabus del corso TPSI del 5° anno per gli istituti tecnici  
+> * [Codice sorgente (per le lezioni che non sono ancora su github wiki)](https://docs.google.com/document/d/12rlBvOeiAw5vm4FVEJ6kPKwoZJ5L7SEmrMClhTGw2Do/edit) 
 ### 1. Stack MEAN  
 > * [TEO] [Introducing to full stack development](https://docs.google.com/document/d/1Ws0qdbgYS6xPtIMYFD5HmHYwyxUd1uLa00UzhN1VtUY)  
 #### 1.1. Node js e Express  
@@ -12,14 +12,40 @@ Syllabus del corso TPSI del 5° anno per gli istituti tecnici
 > * [VER] [Verifiche pratiche](https://drive.google.com/drive/u/0/folders/1VnYCvOsHUCzZy8P-76IdEOQzfm9tIQrs)
 
 #### 1.2. Pagine dinamiche lato server
+> * [TEO] - TODO: Pagine dinamiche lato server vs lato client
 > * [LAB] [Introduzione a PUG](https://docs.google.com/document/d/1icTOEZoq-U1f4tEe9I64g4ERah1DhcZiIksxMGio8gw/)
 > * [LAB] [Pug full site](https://docs.google.com/document/d/1kVMpex-B2gKzVQwX8fSwmQf3Z9LbO94N3idEXzFE18g/)
+> * [LAB] [Passaggio parametri tramite url](https://docs.google.com/document/d/15FD-1r08OL3XFJEf17pGheMndqAJOmie4G9s89PlTEA/)
+> * [PRG] [Progetto - LEGO](https://docs.google.com/document/d/1ZvR2fVn7jH0dCBaqw_54TbNF4J9JHDQ3j70o2J2Cio0/)
+> * [VER] [FILA A - FIGURINE - Pug template + JSON](https://docs.google.com/document/d/1_J-FNJneWFxPEwBTG3RNIdfdIPRzdgUIY4vgHmVVG2s/)
+> * [VER] [FILA B - Canzoni - Pug template + JSON](https://docs.google.com/document/d/1-e4V8eEiDUwYrTievjBKocnBrWKUpGsOulV9mjpAXJ4)
+> * [VER] [FILA REC - Marvel](https://docs.google.com/document/d/1IwmcJGk5SesFFcQpRaJMtFwoo_BUMysRtnWR-4IspAQ/)
+> * [VER] [Fila A - Verifica teorica](https://docs.google.com/forms/d/1FZXo5jApWjVCjDhTOudgnIGjWRyEOp-PhIkUaFntL3k)
+> * [VER] [Fila B - Verifica teorica](https://docs.google.com/forms/d/1toOckDIeet28RJV1FVikEWuPnqEBiN_09WY2yUCsIxM)
 
-#### 1.3. Mongo DB  
+#### 1.3 Pagine dinamiche lato server e REST api (o HTTP api)
+> * [TEO] [Mean stack architecture](https://docs.google.com/document/d/13x3xWAhS4YWekaPyCANkkO-3pLrB5M4k8ZpqslYo1A8)
+> * [TEO] [REST API - WEB API - HTTP API](https://docs.google.com/document/d/1WKmW7dbhtuXgyPl7cPhlv8yySCIpRNsmIaXdGWPXB-0)
+> * [LAB] [Express generator](https://docs.google.com/document/d/1PlbA7fqVueabEnkXn6LGT2-d2JzuAfqgjsDKlZjdcGA/)
+> * [LAB] [Country JS](https://docs.google.com/document/d/1y6jSk83J7mwyI3o7a6jPKFfNH-6ngTs0JeZZ4dQ_D3U/)
+> * [LAB] [Country JS parte 2](https://docs.google.com/document/d/19_3ryjuqmN1FaO4j3TniTuXEnw0jMAdIicIlyoaoY2g)
+> * [PRG] [Progetto - Faker JS](https://docs.google.com/document/d/1MZPzh4CeegDZrSmg2sKH2THKpbzDcyUZpip4Yvlv1Ms/)
+> * [VER] [Fila A-B Random Users](https://docs.google.com/document/d/1BM3pim6PiJj19iZuhmwE4kah0Cw_-dKy-lUDS-y3wFY)
+> * [VER] [Fila Rec Random Users](https://docs.google.com/document/d/12bVAKwY5X-fIrMPFfIIO0qTYSs0L9Im92ukR1ZiniJs)
 
-#### 1.3. Rest Api e Http Api 
-     1.3.1 Http Api Con Node  
-     1.3.2 Http Api Con Python  
+#### 1.4. Mongo DB  
+> * [TEO] [Estratto dal piccolo libro di Mongo DB](https://docs.google.com/document/d/18_qCrKychqSzMOFNaXcCt9-qO1-CoW2i_VOB4XDNxVU/)
+> * [LAB] [Mongo DB Atlas e accesso con compass](https://docs.google.com/document/d/1kB4kdyPuzkC_T-H_Qyj0HBVReI9Dfb9wZfGXHH02M4o)
+> * [LAB] [Estrarre dati da Mongo DB] (https://docs.google.com/document/d/1bh5HDRyYVmy5RPK1cuszD1X8-0iLQXradWj4AyXoGFQ)
+> * [LAB] [Operazioni CRUD su Mongo DB] ---> TODO
+> * [LAB] [Mongo DB e Node JS] (https://docs.google.com/document/d/1L6Ggv98r-l7fkRVWykatM5r8P5R6cE6SBGMkH-slKhU)
+> * [LAB] [Mongo DB e Node Code Refactoring] (https://docs.google.com/document/d/1mbXYYMZduNHH6ZhJkcEgKxbvwQhuklzSoI3sNESdxuM)
+> * [PRG] [Interfaccia per il DB samplemflix] (https://docs.google.com/document/d/1cMJMrM3EuvQDwBQ9fbr6qMTdIs_sHuG3S2Zz7nO8MeY)
+> * [PRG] [SDG - World data bank **ED CIVICA COMPLIENT**] (https://docs.google.com/document/d/1WdVuSF43MeMpd2P2RYkdOE9ME-BHdibmWQQ2grIAXAc)
+
+#### 1.5. HTTP API CON Python
+> * [LAB] [Primo progetto con Flask] (https://github.com/malizia-g/python_http_api/wiki/01---Introduzione)
+ 
 #### 1.4. Ripasso di Angular  
 
 ***

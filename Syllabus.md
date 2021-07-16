@@ -93,10 +93,12 @@ Syllabus del corso TPSI del 5° anno per gli istituti tecnici
 > * [LAB] [Applicazioni multi container](https://docs.google.com/document/d/1jNM7vBAkxLCNXcJexQfttES7co-xQeDH-Jb-7M-xnug/)
 > * [VER] [Verifica teorica su docker](https://docs.google.com/forms/d/1n1_PBbg7mTPW2c3bfzDw7KuyUCfsot4FaQDloM7XhrU)
 
-#### 3.3. Hosting
+#### 3.3. Hosting e Progetti di fine anno
 > * [TEO] TODO - PAAS vs BAAS vs FAAS
 > * [LAB] [Netlify - FAAS](https://docs.google.com/document/d/12cuymJzNRIHPU4bjQ3yYL8Akh6TbQm1yA77KwoE3Cbs/)
 > * [LAB] [Angular app on Netlify](https://docs.google.com/document/d/18A7yJnwx13FWLY8SkaAfUDWNBY6TZHZ23S-10JmY3C0/)
 > * [SRC] [SORGENTI PER NETLIFY - Utili come progetti di base](https://docs.google.com/document/d/1MyxOxqoXijDmG6c8aJvp87q2e8PJUaF_jlT1YHZSO2Q)
 > * [LAB] [Heroku - PAAS](https://github.com/malizia-g/heroku_gitpod/wiki)
 > * [LAB] [Firebase - BAAS] TODO
+> * [LAB] [Github projects] -> TODO
+> * [LAB] [Idee interessanti per progetti di fine anno] -> Todo

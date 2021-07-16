@@ -25,6 +25,8 @@ Syllabus del corso TPSI del 5° anno per gli istituti tecnici
 
 #### 1.3 Pagine dinamiche lato server e REST api (o HTTP api)
 > * [TEO] [Mean stack architecture](https://docs.google.com/document/d/13x3xWAhS4YWekaPyCANkkO-3pLrB5M4k8ZpqslYo1A8)
+> * [TEO] [CORS](https://docs.google.com/document/d/1CcmJi_Wyi76VEhMfUbkTmCh9bq3ZJm7PCSdBbTQHDaE)
+> * [TEO] [CORS 2 - da fare un merge](https://docs.google.com/document/d/1LxKuyQpMe92obSSfFE4-pwf7sQpxtcwa6UNISh5sjUg)
 > * [TEO] [REST API - WEB API - HTTP API](https://docs.google.com/document/d/1WKmW7dbhtuXgyPl7cPhlv8yySCIpRNsmIaXdGWPXB-0)
 > * [LAB] [Express generator](https://docs.google.com/document/d/1PlbA7fqVueabEnkXn6LGT2-d2JzuAfqgjsDKlZjdcGA/)
 > * [LAB] [Country JS](https://docs.google.com/document/d/1y6jSk83J7mwyI3o7a6jPKFfNH-6ngTs0JeZZ4dQ_D3U/)
@@ -70,9 +72,12 @@ Syllabus del corso TPSI del 5° anno per gli istituti tecnici
 
 #### 2.2. Modern Web Applications
 > * [TEO] [Anatomy of a Modern Web Application](https://hpbn.co/primer-on-web-performance/#anatomy-of-a-modern-web-application)
-> * [TEO] -> [Tipologie di chiamate web] TODO
-> * [TEO] -> [AJAX](https://docs.google.com/document/d/17ECtjs_3vffyBK_pgdrB98tGKArL1i0klBl8pqQp1Q4)
-> * [TEO] -> [XmlHttpRequests](https://hpbn.co/xmlhttprequest/)
+> * [TEO] -> [Tipologie di chiamate web e tipi di applicazione WEB (RIA e Reactive)] TODO
+> * [LAB] [AJAX](https://docs.google.com/document/d/17ECtjs_3vffyBK_pgdrB98tGKArL1i0klBl8pqQp1Q4)
+> * [TEO] [XmlHttpRequests](https://hpbn.co/xmlhttprequest/)
+> * [TEO] [Server-sent-events](https://hpbn.co/server-sent-events-sse/)
+> * [TEO] [Websocket](https://hpbn.co/websocket/)
+> * [LAB] [Socket.io](https://github.com/malizia-g/socket_io_angular/wiki)
 
 ***
 
@@ -81,5 +86,6 @@ Syllabus del corso TPSI del 5° anno per gli istituti tecnici
 > * [TEO] [Introduzione](https://docs.google.com/document/d/1TPjh1e9d-5pNc0GkhchldJIqUW1KsMiY0U8yfHWFt5k)
 
 #### 3.2. Infrastructure as a code - Docker
+> * [TEO] Docker(https://docs.google.com/document/d/1lJsYo_yNMpBHL-LzR3ASjNhpWKrPmy0uFAnIeH_vBUo)
 
 #### 3.3. Hosting e cloud computing

@@ -41,14 +41,21 @@ Syllabus del corso TPSI del 5° anno per gli istituti tecnici
 > * [LAB] [Mongo DB e Node JS](https://docs.google.com/document/d/1L6Ggv98r-l7fkRVWykatM5r8P5R6cE6SBGMkH-slKhU)
 > * [LAB] [Mongo DB e Node Code Refactoring](https://docs.google.com/document/d/1mbXYYMZduNHH6ZhJkcEgKxbvwQhuklzSoI3sNESdxuM)
 > * [PRG] [Interfaccia per il DB samplemflix](https://docs.google.com/document/d/1cMJMrM3EuvQDwBQ9fbr6qMTdIs_sHuG3S2Zz7nO8MeY)
+> * [PRG] [sample_mflix pt.2](https://docs.google.com/document/d/1ZJH58N9sV5o59Z9AfRPfM1gbze7g9ZXejgAHBBo2nCo/)
+> * [PRG] [HTTP API - CRUD - MONGO](https://docs.google.com/document/d/1PFWThGgwcqAPODh95sRpNToa-y_PadxhIH5Mz_gmn-8)
+> * [PRG] [HTTP API - CRUD - MONGO pt.2] -> DA FINIRE - (Gli studenti dovrebbero saperlo fare da soli)
+> * [PRG] [Client Angular per clash royale](https://docs.google.com/document/d/1kB4IgDU9O-mmrXcfe7O9QXkAkAwg56jERcdezDvih1U)
 > * [PRG] [SDG - World data bank **ED CIVICA COMPLIENT**](https://docs.google.com/document/d/1WdVuSF43MeMpd2P2RYkdOE9ME-BHdibmWQQ2grIAXAc)
+> * [VER] [Verifiche da template per DAD](https://drive.google.com/drive/folders/16Rex-UWw1V5HmhcxPzreZq4C_og6NcvZ)
 
-#### 1.5. HTTP API CON Python
-> * [LAB] [Primo progetto con Flask] (https://github.com/malizia-g/python_http_api/wiki/01---Introduzione)
- 
-#### 1.4. Ripasso di Angular  
+#### 1.4.1 Mongoose
+> * [TEO] [What's Mongoose??](https://docs.google.com/document/d/1CqtHSJmjB0fzdEQKC4FWES5WC2NxQ27iZoimU50rWsw)
+> * [LAB] [TODO]
 
-***
+#### 1.5. HTTP API con Python
+> * [LAB] [Primo progetto con Flask](https://github.com/malizia-g/python_http_api/wiki/01---Introduzione)
+> * [LAB[ [Accesso a MongoDB con Python]
+
 
 ### 2. Tecnologie per lo sviluppo web moderno
 #### 2.1. Websocket

@@ -65,11 +65,15 @@ Syllabus del corso TPSI del 4° anno per gli istituti tecnici
 > * [NOTA] : [Altre verifiche tipo](https://drive.google.com/drive/u/0/folders/1I3HyR2GFruajouCWYlVNYAmTg-hFUX8p) <- da fare ordine 
 
 
-### 4. Two way data binding and Form validation
+#### 3.5. Two way data binding and Form validation
+> * [@ Output](https://drive.google.com/drive/u/0/folders/1L5cvYWJm54DxHN4xVpxFIgLe4jPa6eJr) <- da sistemare, ma forse è inutile
+> * [Form validation](https://drive.google.com/drive/u/0/folders/1kfzapjh_jXdLWxvbhq1yqQrl6KoLTU9l) <- da sistemare
 
 ***
 
 ### 5. Geojson e Angular
+
+> * [Progetto ReLab](https://drive.google.com/drive/u/0/folders/1JUiclrp8Wclr_cA5Hm7R-J1_4b9OnZXM) <- Da creare una nuova versione con mongo db e leaflet
 
 ***
 

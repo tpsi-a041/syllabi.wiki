@@ -54,12 +54,13 @@ Syllabus del corso TPSI del 5° anno per gli istituti tecnici
 
 #### 1.5. HTTP API con Python
 > * [LAB] [Primo progetto con Flask](https://github.com/malizia-g/python_http_api/wiki/01---Introduzione)
-> * [LAB[ [Accesso a MongoDB con Python]
+> * [LAB] [Accesso a MongoDB con Python]
 
-
-### 2. Tecnologie per lo sviluppo web moderno
-#### 2.1. Websocket
+***
+### 2. Tecnologie per lo sviluppo web moderno (questa parte può essere fatta con sistemi)
 #### 2.2. Oauth 2.0
+> * [TEO] [Oauth 2.0](https://docs.google.com/document/d/1TKVjX4Fbj0Xmgex2zQShzfbLRjIRWZmbBH-5GGxy_Sk/)
+#### 2.1. Websocket
 
 ***
 

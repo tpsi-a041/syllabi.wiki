@@ -33,7 +33,7 @@ Syllabus del corso TPSI del 5° anno per gli istituti tecnici
 > * [VER] [Fila A-B Random Users](https://docs.google.com/document/d/1BM3pim6PiJj19iZuhmwE4kah0Cw_-dKy-lUDS-y3wFY)
 > * [VER] [Fila Rec Random Users](https://docs.google.com/document/d/12bVAKwY5X-fIrMPFfIIO0qTYSs0L9Im92ukR1ZiniJs)
 
-#### 1.4. Mongo DB  
+#### 1.4 Mongo DB  
 > * [TEO] [Estratto dal piccolo libro di Mongo DB](https://docs.google.com/document/d/18_qCrKychqSzMOFNaXcCt9-qO1-CoW2i_VOB4XDNxVU/)
 > * [LAB] [Mongo DB Atlas e accesso con compass](https://docs.google.com/document/d/1kB4kdyPuzkC_T-H_Qyj0HBVReI9Dfb9wZfGXHH02M4o)
 > * [LAB] [Estrarre dati da Mongo DB] (https://docs.google.com/document/d/1bh5HDRyYVmy5RPK1cuszD1X8-0iLQXradWj4AyXoGFQ)

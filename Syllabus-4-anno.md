@@ -31,7 +31,7 @@ Syllabus del corso TPSI del 4° anno per gli istituti tecnici
 > * [VER] [Fila A - Pratico](https://docs.google.com/document/d/1hAiVeXGJPccP4OCNpk5ruN6hIrjvVFRP-2fwcwyXq40/)
 > * [VER] [Fila B - Pratico](https://docs.google.com/document/d/1llX0Sn1Abo7WG03LmgAUUVXgGMmECEpaJftG8iaZwIw)
 
-### 3.2. Angular - Using data
+#### 3.2. Angular - Using data
 > * [LAB] [Using data](https://docs.google.com/document/d/1gEADfHkcp4s4-UCDHlepaLMl9Z1Yrt1DmiDI_WYXht0)
 > * [LAB] [Array and ngFor](https://docs.google.com/document/d/1gEADfHkcp4s4-UCDHlepaLMl9Z1Yrt1DmiDI_WYXht0)
 > * [PRG] [Preparazione alla verifica](https://docs.google.com/document/d/1AGh45u4NnWkxJFyI7f5VVt0jkzm1zp2kABXEYwpfqt4/)

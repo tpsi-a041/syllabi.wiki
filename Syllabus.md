@@ -52,15 +52,27 @@ Syllabus del corso TPSI del 5° anno per gli istituti tecnici
 > * [TEO] [What's Mongoose??](https://docs.google.com/document/d/1CqtHSJmjB0fzdEQKC4FWES5WC2NxQ27iZoimU50rWsw)
 > * [LAB] [TODO]
 
-#### 1.5. HTTP API con Python
+#### 1.5. HTTP API con Python (questa parte può essere fatta con informatica)
 > * [LAB] [Primo progetto con Flask](https://github.com/malizia-g/python_http_api/wiki/01---Introduzione)
 > * [LAB] [Accesso a MongoDB con Python]
 
 ***
 ### 2. Tecnologie per lo sviluppo web moderno (questa parte può essere fatta con sistemi)
-#### 2.2. Oauth 2.0
+> * [Testo utile](https://hpbn.co)
+#### 2.1. Oauth 2.0
 > * [TEO] [Oauth 2.0](https://docs.google.com/document/d/1TKVjX4Fbj0Xmgex2zQShzfbLRjIRWZmbBH-5GGxy_Sk/)
-#### 2.1. Websocket
+> * [LAB] [Angular - Spotify - Routing + Oauth](https://docs.google.com/document/d/1AdoCaseKbKoKU-AvjspSHQiu9dHraU60eNz1Uz85HIc/)
+> * [LAB] [Angular - Spotify - Routing + Oauth pt.2](https://docs.google.com/document/d/1IIaP_RrDjMr7LXRnT0_6YhCsK4tIib74DNWug-18qho/)
+> * [LAB] [Angular - Spotify - Routing + Oauth pt.3](https://docs.google.com/document/d/1ospwAzSppDsmQNiXPwiiJJ9EmdTxjm90HwmPTbLHhJs/)
+> * [LAB] [Angular - Spotify - Routing + Oauth pt.4] -> TODO
+> * [PRG] [Open food facts](https://docs.google.com/document/d/1f-QMD4yx-71XtIf4iIhkBPL4riOjxwMaahVfn6AUGU0)
+> * [VER] [Verifiche da template per DAD](https://drive.google.com/drive/folders/1HGdWOkW2czvGFso9rMJwGv6-j5rOcaZa)
+
+#### 2.2. Modern Web Applications
+> * [TEO] [Anatomy of a Modern Web Application](https://hpbn.co/primer-on-web-performance/#anatomy-of-a-modern-web-application)
+> * [TEO] -> [Tipologie di chiamate web] TODO
+> * [TEO] -> [AJAX](https://docs.google.com/document/d/17ECtjs_3vffyBK_pgdrB98tGKArL1i0klBl8pqQp1Q4)
+> * [TEO] -> [XmlHttpRequests](https://hpbn.co/xmlhttprequest/)
 
 ***
 

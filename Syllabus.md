@@ -77,5 +77,9 @@ Syllabus del corso TPSI del 5° anno per gli istituti tecnici
 ***
 
 ### 3. DevOps e cloud computing (Questa parte può essere fatta con GPOI)
-#### # 3.1. Docker
-#### 3.2. Hosting e cloud computing
+#### 3.1. Microservizi
+> * [TEO] [Introduzione](https://docs.google.com/document/d/1TPjh1e9d-5pNc0GkhchldJIqUW1KsMiY0U8yfHWFt5k)
+
+#### 3.2. Infrastructure as a code - Docker
+
+#### 3.3. Hosting e cloud computing

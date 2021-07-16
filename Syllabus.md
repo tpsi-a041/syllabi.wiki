@@ -76,6 +76,6 @@ Syllabus del corso TPSI del 5° anno per gli istituti tecnici
 
 ***
 
-### 3. DevOps e cloud computing
+### 3. DevOps e cloud computing (Questa parte può essere fatta con GPOI)
 #### # 3.1. Docker
 #### 3.2. Hosting e cloud computing

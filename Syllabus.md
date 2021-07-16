@@ -10,7 +10,13 @@ Syllabus del corso TPSI del 5° anno per gli istituti tecnici
 > * [VER] [Verifica fila A](https://docs.google.com/forms/d/1Rc-pDskQs74NC66kr-icG3_7CfeZD5PYiHYIFzAoAyQ/edit)
 > * [VER] [Verifica fila B](https://docs.google.com/forms/d/1LphkjvAF5ERlNww3xDR_VJRzcFFcZuo9F3tyTE7gvnk/edit)
 > * [VER] [Verifiche pratiche](https://drive.google.com/drive/u/0/folders/1VnYCvOsHUCzZy8P-76IdEOQzfm9tIQrs)
-#### 1.2. Mongo DB  
+
+#### 1.2. Pagine dinamiche lato server
+> * [LAB] [Introduzione a PUG](https://docs.google.com/document/d/1icTOEZoq-U1f4tEe9I64g4ERah1DhcZiIksxMGio8gw/)
+> * [LAB] [Pug full site](https://docs.google.com/document/d/1kVMpex-B2gKzVQwX8fSwmQf3Z9LbO94N3idEXzFE18g/)
+
+#### 1.3. Mongo DB  
+
 #### 1.3. Rest Api e Http Api 
      1.3.1 Http Api Con Node  
      1.3.2 Http Api Con Python  

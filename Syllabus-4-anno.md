@@ -73,7 +73,7 @@ Syllabus del corso TPSI del 4° anno per gli istituti tecnici
 
 ### 5. Progetto ReLab - Geojson, Angular, HttpApi in Python e MongoDB
 
-> * [Progetto ReLab](https://drive.google.com/drive/u/0/folders/1JUiclrp8Wclr_cA5Hm7R-J1_4b9OnZXM) <- Da creare una nuova versione con mongo db e leaflet?
+> * [Progetto ReLab](https://github.com/malizia-g/python_http_api_relab/wiki) <- Da creare una nuova versione con leaflet?
 
 ***
 

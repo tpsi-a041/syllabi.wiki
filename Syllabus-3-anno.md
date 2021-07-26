@@ -6,7 +6,7 @@ Syllabus del corso TPSI del 3° anno per gli istituti tecnici
 > * [[LAB] - Introduzione all'ambiente di lavoro](https://docs.google.com/document/d/1sV7mfiiruFAKb3Gy7BIN9Epkphq1-gqntV6MgCG7nv0/edit)
 > * [[LAB] - Canvas e DOM](https://docs.google.com/document/d/1Lb7y3zFH-32HEOmp40PH5VlUqhQ7O769hKrPjWR_nBE/edit?usp=sharing)
 > * [[LAB] - Canvas e rettangoli Preparazione alla verifica](https://docs.google.com/document/d/1ZQ-JEFPEHMIRrqjqRqQoII41cKZpS_YPju4LWfKGC2I/edit?usp=sharing)
-> * [[VER] - Verifica su canvas] - https://docs.google.com/document/d/1M3NWZZJlcx5Z0iGq36kUCdxXEsZk4XwwYhhaMxQH1EI/edit?usp=sharing
+> * [[VER] - Verifica su canvas](https://docs.google.com/document/d/1M3NWZZJlcx5Z0iGq36kUCdxXEsZk4XwwYhhaMxQH1EI)
 
 #### 1.2 Oggetti Javascript
 > * [[LAB] - Creare oggetti in Javascript](https://docs.google.com/document/d/1M3NWZZJlcx5Z0iGq36kUCdxXEsZk4XwwYhhaMxQH1EI)
@@ -35,7 +35,7 @@ Syllabus del corso TPSI del 3° anno per gli istituti tecnici
 > * [[LAB] - Tile game pt.2 - Aggiunta dei tile al progetto ninja](https://docs.google.com/document/d/1c-8ajE_XONmHgZt61LavO4hrjw57b36kbi6HbYDkeRk)
 > * [[LAB] - Proprietà della programmazione ad oggetti](https://docs.google.com/document/d/1Uz9PWQwVDwlC5p_M0dErkUPkHCyt8LOq1XILry7xk5E/)
 > * [[VER] - Riepilogo](https://docs.google.com/forms/d/1HZyNAApDe0U1PyIg4C9O81oNmbXW6xZai5-5Ohhjx2w)
-> * [[LAB] - Multi level game](https://docs.google.com/document/d/1laSihFpXJLabTgTf8HkQfHPTEh9fUMHWO_VeHAipN0o] 
+> * [[LAB] - Multi level game](https://docs.google.com/document/d/1laSihFpXJLabTgTf8HkQfHPTEh9fUMHWO_VeHAipN0o)
 
 ### 2. HTML5 - CSS
 #### 2.1 Introduzione

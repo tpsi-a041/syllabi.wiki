@@ -66,6 +66,8 @@ Syllabus del corso TPSI del 4° anno per gli istituti tecnici
 > * [LAB] [Verifica Fila A - B](https://docs.google.com/document/d/1nku1Dxbr7cw9qptkb128l3jvcC-PAIdHyofdj1VChzk/)
 > * [NOTA] : [Altre verifiche tipo](https://drive.google.com/drive/u/0/folders/1I3HyR2GFruajouCWYlVNYAmTg-hFUX8p) <- da fare ordine 
 
+#### 3.4 Routing in Angular
+> * [LAB] [Angular Routing](https://docs.google.com/document/d/1kQePybduSqajaN_Ym0P11QAapiIhk5M3NL0OeNrZ5Yk)
 
 #### 3.5. Two way data binding and Form validation
 > * [@ Output](https://drive.google.com/drive/u/0/folders/1L5cvYWJm54DxHN4xVpxFIgLe4jPa6eJr) <- da sistemare, ma forse è inutile

@@ -92,6 +92,7 @@ Syllabus del corso TPSI del 5° anno per gli istituti tecnici
 > * [LAB] [Volumi su Docker](https://docs.google.com/document/d/13Mmm9EEG-wS8-QVH_gtlMoZjrt122gVCmngKi56dsUw)
 > * [LAB] [Applicazioni multi container](https://docs.google.com/document/d/1jNM7vBAkxLCNXcJexQfttES7co-xQeDH-Jb-7M-xnug/)
 > * [VER] [Verifica teorica su docker](https://docs.google.com/forms/d/1n1_PBbg7mTPW2c3bfzDw7KuyUCfsot4FaQDloM7XhrU)
+> * [LAB] [Docker - Gitpod - Multicontainer app](https://github.com/malizia-g/docker-gitpod/wiki)
 
 #### 3.3. Hosting e Progetti di fine anno
 > * [TEO] TODO - PAAS vs BAAS vs FAAS
